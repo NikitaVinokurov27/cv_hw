@@ -1,0 +1,42 @@
+{
+  "pretrained": [
+    {
+      "name": "oi5_ball/0226.jpg",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "name": "oi5_ball/0000.jpg",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "name": "oi5_ball/0124.jpg",
+      "tp": 0,
+      "fp": 2,
+      "fn": 5
+    }
+  ],
+  "scratch": [
+    {
+      "name": "oi5_ball/0226.jpg",
+      "tp": 0,
+      "fp": 0,
+      "fn": 3
+    },
+    {
+      "name": "oi5_ball/0000.jpg",
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "name": "oi5_ball/0124.jpg",
+      "tp": 0,
+      "fp": 0,
+      "fn": 5
+    }
+  ]
+}

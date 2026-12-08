@@ -1,0 +1,5 @@
+experiment,score_threshold,tp,fp,fn,small_count,small_misses
+pretrained,0.3,139,92,352,165,156
+pretrained,0.25,187,607,304,165,141
+scratch,0.3,1,7,490,165,165
+scratch,0.25,68,1571,423,165,165

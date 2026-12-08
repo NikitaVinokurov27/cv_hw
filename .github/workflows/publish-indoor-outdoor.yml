@@ -1,0 +1,29 @@
+name: Publish Indoor Outdoor dataset
+on:
+  push:
+    paths:
+      - '.github/workflows/publish-indoor-outdoor.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download and verify original archive
+        run: |
+          set -euo pipefail
+          url=$(curl -fsSG 'https://cloud-api.yandex.net/v1/disk/public/resources/download' --data-urlencode 'public_key=https://disk.360.yandex.ru/d/SynB_qWFvG0V4g' | jq -er .href)
+          curl -fL --retry 3 "$url" -o indoor-outdoor.zip
+          echo 'cabdf3daac9cbac7cc20c2f615b28ffdc9f0459d43539f07ad6b615053287944  indoor-outdoor.zip' | sha256sum -c -
+      - name: Publish archive as release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if ! gh release view indoor-outdoor-dataset >/dev/null 2>&1; then
+            gh release create indoor-outdoor-dataset --target main --title 'Indoor / Outdoor dataset' --notes 'Original dataset from the CV course, verified by SHA-256.' indoor-outdoor.zip
+          else
+            gh release upload indoor-outdoor-dataset indoor-outdoor.zip --clobber
+          fi

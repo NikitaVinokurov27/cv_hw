@@ -1,0 +1,75 @@
+name: Execute CV homework
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  OMP_NUM_THREADS: '4'
+  MKL_NUM_THREADS: '4'
+jobs:
+  train:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix:
+        experiment: [baseline, lr_0001, unstratified]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: |
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install nbformat nbclient ipykernel numpy pandas matplotlib requests pillow scikit-learn tqdm
+          sudo mkdir -p /content
+          sudo chown "$(id -u):$(id -g)" /content
+      - name: Train full experiment (10 epochs)
+        run: python hw1/run_notebook.py train --experiment ${{ matrix.experiment }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: experiment-${{ matrix.experiment }}
+          path: run/experiment-${{ matrix.experiment }}/
+          if-no-files-found: error
+  combine:
+    needs: train
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install dependencies
+        run: |
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install nbformat nbclient ipykernel numpy pandas matplotlib requests pillow scikit-learn tqdm
+          sudo mkdir -p /content
+          sudo chown "$(id -u):$(id -g)" /content
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: experiment-*
+          path: run
+      - name: Execute analysis and assemble notebook
+        run: python hw1/run_notebook.py combine
+      - uses: actions/upload-artifact@v4
+        with:
+          name: executed-homework
+          path: run/final/
+          if-no-files-found: error
+      - name: Publish completed notebook and metrics
+        run: |
+          git fetch origin main
+          git switch -C main origin/main
+          mkdir -p hw1/github_run
+          cp run/final/* hw1/github_run/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hw1/github_run/
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish completed GitHub training results"
+            git push origin main
+          fi

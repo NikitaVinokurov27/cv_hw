@@ -1,0 +1,1000 @@
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660><function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+
+Traceback (most recent call last):
+Traceback (most recent call last):
+
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+        self._shutdown_workers()self._shutdown_workers()
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+        if w.is_alive():if w.is_alive():
+
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+      File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+assert self._parent_pid == os.getpid(), 'can only test a child process'    
+assert self._parent_pid == os.getpid(), 'can only test a child process'AssertionError
+: can only test a child processAssertionError: 
+can only test a child process
+Exception ignored in: Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+<function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>Traceback (most recent call last):
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+Traceback (most recent call last):
+      File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+        if w.is_alive():if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+
+      File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+assert self._parent_pid == os.getpid(), 'can only test a child process'    
+assert self._parent_pid == os.getpid(), 'can only test a child process'AssertionError
+: AssertionError: can only test a child process
+can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+Exception ignored in:   File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+<function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>    
+assert self._parent_pid == os.getpid(), 'can only test a child process'Traceback (most recent call last):
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+AssertionError    : can only test a child processself._shutdown_workers()
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionErrorException ignored in: : <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>can only test a child process
+Traceback (most recent call last):
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    Exception ignored in: if w.is_alive():<function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+Traceback (most recent call last):
+      File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+assert self._parent_pid == os.getpid(), 'can only test a child process'
+    AssertionErrorself._shutdown_workers(): can only test a child process
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+Exception ignored in:     assert self._parent_pid == os.getpid(), 'can only test a child process'<function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+
+Traceback (most recent call last):
+AssertionError  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+:     can only test a child processself._shutdown_workers()
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660><function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+Traceback (most recent call last):
+      File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+self._shutdown_workers()    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+        if w.is_alive():if w.is_alive():
+
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+        assert self._parent_pid == os.getpid(), 'can only test a child process'
+assert self._parent_pid == os.getpid(), 'can only test a child process'AssertionError
+AssertionError: : can only test a child processcan only test a child process
+
+Exception ignored in: Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660><function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+      File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+self._shutdown_workers()    
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+if w.is_alive():
+      File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+if w.is_alive():    
+assert self._parent_pid == os.getpid(), 'can only test a child process'  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+
+    AssertionErrorassert self._parent_pid == os.getpid(), 'can only test a child process': 
+can only test a child process
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>Exception ignored in: 
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+<function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>    self._shutdown_workers()
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+
+      File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+self._shutdown_workers()    
+if w.is_alive():
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+        if w.is_alive():
+assert self._parent_pid == os.getpid(), 'can only test a child process'  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+
+    AssertionErrorassert self._parent_pid == os.getpid(), 'can only test a child process'
+: AssertionError: can only test a child processcan only test a child process
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+      File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'Exception ignored in: 
+<function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>AssertionError
+: can only test a child processTraceback (most recent call last):
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+Exception ignored in:     self._shutdown_workers()<function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+
+Traceback (most recent call last):
+      File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+if w.is_alive():
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    if w.is_alive():    assert self._parent_pid == os.getpid(), 'can only test a child process'
+
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+AssertionError: can only test a child process    assert self._parent_pid == os.getpid(), 'can only test a child process'
+
+Exception ignored in: AssertionError: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+can only test a child process  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+Exception ignored in:     <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>assert self._parent_pid == os.getpid(), 'can only test a child process'
+
+Traceback (most recent call last):
+AssertionError:   File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+can only test a child process    
+self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660><function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+
+    Traceback (most recent call last):
+self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    self._shutdown_workers()
+      File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+if w.is_alive():    
+if w.is_alive():  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+
+    assert self._parent_pid == os.getpid(), 'can only test a child process'  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+
+AssertionError    : assert self._parent_pid == os.getpid(), 'can only test a child process'
+can only test a child processAssertionError
+: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Exception ignored in: Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+<function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>    
+self._shutdown_workers()Traceback (most recent call last):
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+        if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+self._shutdown_workers()    
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+assert self._parent_pid == os.getpid(), 'can only test a child process'    if w.is_alive():
+
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+AssertionError    : assert self._parent_pid == os.getpid(), 'can only test a child process'can only test a child process
+
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+Exception ignored in:   File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>self._shutdown_workers()
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+Traceback (most recent call last):
+      File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+if w.is_alive():    
+self._shutdown_workers()
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+      File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    assert self._parent_pid == os.getpid(), 'can only test a child process'if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+
+AssertionError    assert self._parent_pid == os.getpid(), 'can only test a child process': 
+can only test a child processAssertionError
+: can only test a child processException ignored in: 
+<function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+Exception ignored in:   File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+<function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>    self._shutdown_workers()
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+        self._shutdown_workers()if w.is_alive():
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+
+      File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+if w.is_alive():
+      File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+assert self._parent_pid == os.getpid(), 'can only test a child process'    
+assert self._parent_pid == os.getpid(), 'can only test a child process'AssertionError
+: AssertionError: can only test a child processcan only test a child process
+
+Exception ignored in: Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660><function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+Traceback (most recent call last):
+      File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+self._shutdown_workers()    
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+self._shutdown_workers()    
+if w.is_alive():
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+      File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+if w.is_alive():AssertionError
+: can only test a child process
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>    
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+assert self._parent_pid == os.getpid(), 'can only test a child process'    
+AssertionErrorself._shutdown_workers(): 
+can only test a child process  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    
+if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child processException ignored in: 
+<function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Exception ignored in: Traceback (most recent call last):
+<function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+
+    Traceback (most recent call last):
+self._shutdown_workers()  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+
+      File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+self._shutdown_workers()
+    if w.is_alive():  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+
+      File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+if w.is_alive():    
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+assert self._parent_pid == os.getpid(), 'can only test a child process'    
+assert self._parent_pid == os.getpid(), 'can only test a child process'AssertionError
+AssertionError: can only test a child process: 
+can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Exception ignored in: Traceback (most recent call last):
+<function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+Traceback (most recent call last):
+      File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+self._shutdown_workers()
+      File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+self._shutdown_workers()
+    if w.is_alive():  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+
+      File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    if w.is_alive():
+assert self._parent_pid == os.getpid(), 'can only test a child process'
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+AssertionError    assert self._parent_pid == os.getpid(), 'can only test a child process': 
+can only test a child processAssertionError
+: can only test a child processException ignored in: 
+<function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+Exception ignored in:     <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+
+    Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+if w.is_alive():    
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+self._shutdown_workers()    
+assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+:     can only test a child processif w.is_alive():
+
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+Exception ignored in:     <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>assert self._parent_pid == os.getpid(), 'can only test a child process'
+
+Traceback (most recent call last):
+AssertionError  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+:     self._shutdown_workers()can only test a child process
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>    
+if w.is_alive():Traceback (most recent call last):
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+        assert self._parent_pid == os.getpid(), 'can only test a child process'self._shutdown_workers()
+AssertionError
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+:     can only test a child process
+if w.is_alive():
+Exception ignored in:   File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+assert self._parent_pid == os.getpid(), 'can only test a child process'Traceback (most recent call last):
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+AssertionError    : can only test a child processself._shutdown_workers()
+
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+Exception ignored in:     <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+
+    Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+assert self._parent_pid == os.getpid(), 'can only test a child process'    
+self._shutdown_workers()AssertionError
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+: can only test a child process    
+if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+Exception ignored in:     <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+assert self._parent_pid == os.getpid(), 'can only test a child process'
+Traceback (most recent call last):
+AssertionError  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+: can only test a child process    
+self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+Exception ignored in:     <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>if w.is_alive():
+
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+Traceback (most recent call last):
+AssertionError  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+: can only test a child process    
+Exception ignored in: self._shutdown_workers()<function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+      File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+        if w.is_alive():if w.is_alive():
+
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+        assert self._parent_pid == os.getpid(), 'can only test a child process'assert self._parent_pid == os.getpid(), 'can only test a child process'
+
+AssertionError: AssertionErrorcan only test a child process: 
+can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError
+: can only test a child process
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+
+
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+Exception ignored in:     assert self._parent_pid == os.getpid(), 'can only test a child process'<function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+
+AssertionError: Traceback (most recent call last):
+can only test a child process  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
+Exception ignored in: <function _MultiProcessingDataLoaderIter.__del__ at 0x7c5515ede660>
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1706, in __del__
+    self._shutdown_workers()
+  File "/usr/local/lib/python3.13/dist-packages/torch/utils/data/dataloader.py", line 1675, in _shutdown_workers
+    if w.is_alive():
+  File "/usr/lib/python3.13/multiprocessing/process.py", line 160, in is_alive
+    assert self._parent_pid == os.getpid(), 'can only test a child process'
+AssertionError: can only test a child process
