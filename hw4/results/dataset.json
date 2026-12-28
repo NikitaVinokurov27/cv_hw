@@ -1,0 +1,72 @@
+{
+  "listed": 7349,
+  "excluded": {},
+  "visual_pairs": [
+    [
+      "Bombay_113",
+      "Bombay_75"
+    ]
+  ],
+  "role_changes_for_similar_frames": {
+    "test": 12,
+    "val": 5
+  },
+  "splits": {
+    "train": {
+      "classes": [
+        6,
+        21,
+        13,
+        10,
+        23,
+        27,
+        28,
+        5,
+        25,
+        30,
+        34,
+        32,
+        33,
+        11,
+        12,
+        20,
+        29,
+        17,
+        37,
+        7,
+        26,
+        1,
+        36
+      ],
+      "images": 4579
+    },
+    "val": {
+      "classes": [
+        14,
+        19,
+        3,
+        35,
+        31,
+        22,
+        4
+      ],
+      "images": 1387,
+      "query": 466,
+      "gallery": 921
+    },
+    "test": {
+      "classes": [
+        24,
+        9,
+        15,
+        16,
+        18,
+        2,
+        8
+      ],
+      "images": 1383,
+      "query": 466,
+      "gallery": 917
+    }
+  }
+}

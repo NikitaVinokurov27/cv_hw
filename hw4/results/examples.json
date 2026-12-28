@@ -1,0 +1,632 @@
+[
+  {
+    "query": {
+      "image_id": "boxer_161",
+      "path": "images/boxer_161.jpg",
+      "class_id": 9,
+      "split": "test",
+      "role": "query"
+    },
+    "ap_A": 0.4780337998675609,
+    "ap_selected": 0.24822625219804081,
+    "A": [
+      {
+        "image_id": "boxer_22",
+        "path": "images/boxer_22.jpg",
+        "class_id": 9,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.74666827917099,
+        "relevant": true
+      },
+      {
+        "image_id": "boxer_160",
+        "path": "images/boxer_160.jpg",
+        "class_id": 9,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.735232949256897,
+        "relevant": true
+      },
+      {
+        "image_id": "boxer_139",
+        "path": "images/boxer_139.jpg",
+        "class_id": 9,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.7316620349884033,
+        "relevant": true
+      },
+      {
+        "image_id": "boxer_66",
+        "path": "images/boxer_66.jpg",
+        "class_id": 9,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.7253908514976501,
+        "relevant": true
+      },
+      {
+        "image_id": "Bombay_79",
+        "path": "images/Bombay_79.jpg",
+        "class_id": 8,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.718645453453064,
+        "relevant": false
+      }
+    ],
+    "B": [
+      {
+        "image_id": "Bombay_215",
+        "path": "images/Bombay_215.jpg",
+        "class_id": 8,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.859616219997406,
+        "relevant": false
+      },
+      {
+        "image_id": "Bombay_73",
+        "path": "images/Bombay_73.jpg",
+        "class_id": 8,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8573045134544373,
+        "relevant": false
+      },
+      {
+        "image_id": "Bombay_60",
+        "path": "images/Bombay_60.jpg",
+        "class_id": 8,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.85631263256073,
+        "relevant": false
+      },
+      {
+        "image_id": "Bombay_137",
+        "path": "images/Bombay_137.jpg",
+        "class_id": 8,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8466727137565613,
+        "relevant": false
+      },
+      {
+        "image_id": "Bombay_154",
+        "path": "images/Bombay_154.jpg",
+        "class_id": 8,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8455009460449219,
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "query": {
+      "image_id": "german_shorthaired_46",
+      "path": "images/german_shorthaired_46.jpg",
+      "class_id": 15,
+      "split": "test",
+      "role": "query"
+    },
+    "ap_A": 0.4545293527945261,
+    "ap_selected": 0.3298865202443201,
+    "A": [
+      {
+        "image_id": "german_shorthaired_125",
+        "path": "images/german_shorthaired_125.jpg",
+        "class_id": 15,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.796779990196228,
+        "relevant": true
+      },
+      {
+        "image_id": "german_shorthaired_18",
+        "path": "images/german_shorthaired_18.jpg",
+        "class_id": 15,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.79487144947052,
+        "relevant": true
+      },
+      {
+        "image_id": "german_shorthaired_152",
+        "path": "images/german_shorthaired_152.jpg",
+        "class_id": 15,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.792303204536438,
+        "relevant": true
+      },
+      {
+        "image_id": "german_shorthaired_61",
+        "path": "images/german_shorthaired_61.jpg",
+        "class_id": 15,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.791631817817688,
+        "relevant": true
+      },
+      {
+        "image_id": "german_shorthaired_163",
+        "path": "images/german_shorthaired_163.jpg",
+        "class_id": 15,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.7908691167831421,
+        "relevant": true
+      }
+    ],
+    "B": [
+      {
+        "image_id": "american_bulldog_191",
+        "path": "images/american_bulldog_191.jpg",
+        "class_id": 2,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.9065175652503967,
+        "relevant": false
+      },
+      {
+        "image_id": "german_shorthaired_18",
+        "path": "images/german_shorthaired_18.jpg",
+        "class_id": 15,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8985916376113892,
+        "relevant": true
+      },
+      {
+        "image_id": "american_bulldog_51",
+        "path": "images/american_bulldog_51.jpg",
+        "class_id": 2,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.889285683631897,
+        "relevant": false
+      },
+      {
+        "image_id": "boxer_33",
+        "path": "images/boxer_33.jpg",
+        "class_id": 9,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8875526785850525,
+        "relevant": false
+      },
+      {
+        "image_id": "american_bulldog_112",
+        "path": "images/american_bulldog_112.jpg",
+        "class_id": 2,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.887030839920044,
+        "relevant": false
+      }
+    ]
+  },
+  {
+    "query": {
+      "image_id": "american_bulldog_13",
+      "path": "images/american_bulldog_13.jpg",
+      "class_id": 2,
+      "split": "test",
+      "role": "query"
+    },
+    "ap_A": 0.6154495286657999,
+    "ap_selected": 0.7374214955889616,
+    "A": [
+      {
+        "image_id": "boxer_59",
+        "path": "images/boxer_59.jpg",
+        "class_id": 9,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8836918473243713,
+        "relevant": false
+      },
+      {
+        "image_id": "american_bulldog_12",
+        "path": "images/american_bulldog_12.jpg",
+        "class_id": 2,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8825345039367676,
+        "relevant": true
+      },
+      {
+        "image_id": "american_bulldog_182",
+        "path": "images/american_bulldog_182.jpg",
+        "class_id": 2,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8680312633514404,
+        "relevant": true
+      },
+      {
+        "image_id": "boxer_198",
+        "path": "images/boxer_198.jpg",
+        "class_id": 9,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8626080751419067,
+        "relevant": false
+      },
+      {
+        "image_id": "american_bulldog_190",
+        "path": "images/american_bulldog_190.jpg",
+        "class_id": 2,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8600319623947144,
+        "relevant": true
+      }
+    ],
+    "B": [
+      {
+        "image_id": "american_bulldog_125",
+        "path": "images/american_bulldog_125.jpg",
+        "class_id": 2,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.9383131265640259,
+        "relevant": true
+      },
+      {
+        "image_id": "american_bulldog_12",
+        "path": "images/american_bulldog_12.jpg",
+        "class_id": 2,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.9367333054542542,
+        "relevant": true
+      },
+      {
+        "image_id": "american_bulldog_44",
+        "path": "images/american_bulldog_44.jpg",
+        "class_id": 2,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.9337144494056702,
+        "relevant": true
+      },
+      {
+        "image_id": "american_bulldog_118",
+        "path": "images/american_bulldog_118.jpg",
+        "class_id": 2,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.9322568774223328,
+        "relevant": true
+      },
+      {
+        "image_id": "american_bulldog_111",
+        "path": "images/american_bulldog_111.jpg",
+        "class_id": 2,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.9314191341400146,
+        "relevant": true
+      }
+    ]
+  },
+  {
+    "query": {
+      "image_id": "Persian_2",
+      "path": "images/Persian_2.jpg",
+      "class_id": 24,
+      "split": "test",
+      "role": "query"
+    },
+    "ap_A": 0.8525889702071346,
+    "ap_selected": 0.8482596702065898,
+    "A": [
+      {
+        "image_id": "Persian_36",
+        "path": "images/Persian_36.jpg",
+        "class_id": 24,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8847442865371704,
+        "relevant": true
+      },
+      {
+        "image_id": "Persian_5",
+        "path": "images/Persian_5.jpg",
+        "class_id": 24,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8377799987792969,
+        "relevant": true
+      },
+      {
+        "image_id": "Persian_147",
+        "path": "images/Persian_147.jpg",
+        "class_id": 24,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.833408772945404,
+        "relevant": true
+      },
+      {
+        "image_id": "Persian_183",
+        "path": "images/Persian_183.jpg",
+        "class_id": 24,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8330272436141968,
+        "relevant": true
+      },
+      {
+        "image_id": "Bombay_140",
+        "path": "images/Bombay_140.jpg",
+        "class_id": 8,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8316396474838257,
+        "relevant": false
+      }
+    ],
+    "B": [
+      {
+        "image_id": "Persian_36",
+        "path": "images/Persian_36.jpg",
+        "class_id": 24,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.932306170463562,
+        "relevant": true
+      },
+      {
+        "image_id": "Persian_147",
+        "path": "images/Persian_147.jpg",
+        "class_id": 24,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.9235148429870605,
+        "relevant": true
+      },
+      {
+        "image_id": "Persian_239",
+        "path": "images/Persian_239.jpg",
+        "class_id": 24,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.9117251038551331,
+        "relevant": true
+      },
+      {
+        "image_id": "Persian_194",
+        "path": "images/Persian_194.jpg",
+        "class_id": 24,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.9041533470153809,
+        "relevant": true
+      },
+      {
+        "image_id": "Persian_46",
+        "path": "images/Persian_46.jpg",
+        "class_id": 24,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8994051814079285,
+        "relevant": true
+      }
+    ]
+  },
+  {
+    "query": {
+      "image_id": "great_pyrenees_118",
+      "path": "images/great_pyrenees_118.jpg",
+      "class_id": 16,
+      "split": "test",
+      "role": "query"
+    },
+    "ap_A": 0.9988093203738397,
+    "ap_selected": 0.9988169045147615,
+    "A": [
+      {
+        "image_id": "great_pyrenees_158",
+        "path": "images/great_pyrenees_158.jpg",
+        "class_id": 16,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8650638461112976,
+        "relevant": true
+      },
+      {
+        "image_id": "great_pyrenees_151",
+        "path": "images/great_pyrenees_151.jpg",
+        "class_id": 16,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8642194271087646,
+        "relevant": true
+      },
+      {
+        "image_id": "great_pyrenees_149",
+        "path": "images/great_pyrenees_149.jpg",
+        "class_id": 16,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8605596423149109,
+        "relevant": true
+      },
+      {
+        "image_id": "great_pyrenees_171",
+        "path": "images/great_pyrenees_171.jpg",
+        "class_id": 16,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.85926353931427,
+        "relevant": true
+      },
+      {
+        "image_id": "great_pyrenees_53",
+        "path": "images/great_pyrenees_53.jpg",
+        "class_id": 16,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8489737510681152,
+        "relevant": true
+      }
+    ],
+    "B": [
+      {
+        "image_id": "great_pyrenees_136",
+        "path": "images/great_pyrenees_136.jpg",
+        "class_id": 16,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.942768931388855,
+        "relevant": true
+      },
+      {
+        "image_id": "great_pyrenees_158",
+        "path": "images/great_pyrenees_158.jpg",
+        "class_id": 16,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.9416257739067078,
+        "relevant": true
+      },
+      {
+        "image_id": "great_pyrenees_4",
+        "path": "images/great_pyrenees_4.jpg",
+        "class_id": 16,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.9414310455322266,
+        "relevant": true
+      },
+      {
+        "image_id": "great_pyrenees_173",
+        "path": "images/great_pyrenees_173.jpg",
+        "class_id": 16,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.9401874542236328,
+        "relevant": true
+      },
+      {
+        "image_id": "great_pyrenees_89",
+        "path": "images/great_pyrenees_89.jpg",
+        "class_id": 16,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.9400468468666077,
+        "relevant": true
+      }
+    ]
+  },
+  {
+    "query": {
+      "image_id": "Bombay_113",
+      "path": "images/Bombay_113.jpg",
+      "class_id": 8,
+      "split": "test",
+      "role": "query"
+    },
+    "ap_A": 0.9861455347256712,
+    "ap_selected": 0.9860790315414241,
+    "A": [
+      {
+        "image_id": "Bombay_178",
+        "path": "images/Bombay_178.jpg",
+        "class_id": 8,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8718870878219604,
+        "relevant": true
+      },
+      {
+        "image_id": "Bombay_4",
+        "path": "images/Bombay_4.jpg",
+        "class_id": 8,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.871094822883606,
+        "relevant": true
+      },
+      {
+        "image_id": "Bombay_182",
+        "path": "images/Bombay_182.jpg",
+        "class_id": 8,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8599534034729004,
+        "relevant": true
+      },
+      {
+        "image_id": "Bombay_172",
+        "path": "images/Bombay_172.jpg",
+        "class_id": 8,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8459094762802124,
+        "relevant": true
+      },
+      {
+        "image_id": "Bombay_13",
+        "path": "images/Bombay_13.jpg",
+        "class_id": 8,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.8417863249778748,
+        "relevant": true
+      }
+    ],
+    "B": [
+      {
+        "image_id": "Bombay_30",
+        "path": "images/Bombay_30.jpg",
+        "class_id": 8,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.9139363169670105,
+        "relevant": true
+      },
+      {
+        "image_id": "Bombay_4",
+        "path": "images/Bombay_4.jpg",
+        "class_id": 8,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.9085276126861572,
+        "relevant": true
+      },
+      {
+        "image_id": "Bombay_164",
+        "path": "images/Bombay_164.jpg",
+        "class_id": 8,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.9027869701385498,
+        "relevant": true
+      },
+      {
+        "image_id": "Bombay_185",
+        "path": "images/Bombay_185.jpg",
+        "class_id": 8,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.90218585729599,
+        "relevant": true
+      },
+      {
+        "image_id": "Bombay_172",
+        "path": "images/Bombay_172.jpg",
+        "class_id": 8,
+        "split": "test",
+        "role": "gallery",
+        "score": 0.9016937613487244,
+        "relevant": true
+      }
+    ]
+  }
+]

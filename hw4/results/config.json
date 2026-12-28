@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "epochs": 3,
+  "steps_per_epoch": 48,
+  "torch": "2.7.1+cpu",
+  "device": "cpu",
+  "threads": 4,
+  "weights_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "manifest_sha256": "51cb0d1af28f7aeeef00978c2f56522696dd3294f888ef37a9cd44e95940f994",
+  "p": 8,
+  "k": 4,
+  "margin": 0.2,
+  "train_crop": 112,
+  "eval_crop": 224,
+  "head_lr": 0.001,
+  "layer4_lr": 0.0001,
+  "weight_decay": 0.0001,
+  "mining": {
+    "B": "random",
+    "C": "hard",
+    "D": "hard"
+  },
+  "models": {
+    "A": {
+      "dim": 512,
+      "trainable": 0
+    },
+    "B": {
+      "dim": 128,
+      "trainable": 65664
+    },
+    "C": {
+      "dim": 128,
+      "trainable": 65664
+    },
+    "D": {
+      "dim": 128,
+      "trainable": 8459392
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "selected": "B",
+  "models": {
+    "A": {
+      "recall_1": 0.9785407725321889,
+      "recall_5": 0.9935622317596566,
+      "map": 0.8875460378619418
+    },
+    "B": {
+      "recall_1": 0.9635193133047211,
+      "recall_5": 0.9892703862660944,
+      "map": 0.86555023501022
+    }
+  },
+  "delta_pp": {
+    "recall_1": -1.5021459227467782,
+    "recall_5": -0.42918454935622075,
+    "map": -2.1995802851721757
+  },
+  "checks": {
+    "A": {
+      "queries_checked": 466,
+      "gallery_index_size": 917,
+      "dimensions": 512,
+      "exact_top5_equal_ids_out_of_160": 160,
+      "exact_search_max_score_error": 5.364418029785156e-07,
+      "l2_max_error": 4.76837158203125e-07,
+      "l2_top5_equal_ids": 2330,
+      "reloaded_top5_queries": 32
+    },
+    "B": {
+      "queries_checked": 466,
+      "gallery_index_size": 917,
+      "dimensions": 128,
+      "exact_top5_equal_ids_out_of_160": 160,
+      "exact_search_max_score_error": 5.960464477539062e-07,
+      "l2_max_error": 4.76837158203125e-07,
+      "l2_top5_equal_ids": 2330,
+      "reloaded_top5_queries": 32
+    }
+  }
+}
