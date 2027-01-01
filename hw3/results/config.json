@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "epochs": 8,
+  "batch_size": 24,
+  "size": 128,
+  "lr": 0.002,
+  "threads": 4,
+  "torch": "2.7.1+cpu",
+  "trainable_parameters": 261889,
+  "train": 1464,
+  "val": 1449,
+  "train_sha256": "aa623bd2c8ce4443a8aaae51c524c0eb165e8e44caf6aa9e3ad33d7b75a3ef20",
+  "val_sha256": "cdc1326d12f69ce5153aa5da04a4d8783e146868d42d19f82f44e74b97ac907d",
+  "initialization": "random",
+  "variants": {
+    "A": {
+      "dice_weight": 0.0,
+      "extra_augmentations": false
+    },
+    "B": {
+      "dice_weight": 1.0,
+      "extra_augmentations": false
+    },
+    "C": {
+      "dice_weight": 1.0,
+      "extra_augmentations": true
+    }
+  }
+}
